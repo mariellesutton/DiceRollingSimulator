@@ -1,0 +1,14 @@
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/bin/Debug/net10.0/DiceRollingSimulator
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/bin/Debug/net10.0/DiceRollingSimulator.deps.json
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/bin/Debug/net10.0/DiceRollingSimulator.runtimeconfig.json
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/bin/Debug/net10.0/DiceRollingSimulator.dll
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/bin/Debug/net10.0/DiceRollingSimulator.pdb
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.AssemblyInfoInputs.cache
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.AssemblyInfo.cs
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.csproj.CoreCompileInputs.cache
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.dll
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/refint/DiceRollingSimulator.dll
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.pdb
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/DiceRollingSimulator.genruntimeconfig.cache
+/Users/mariellesutton/RiderProjects/DiceRollingSimulator/obj/Debug/net10.0/ref/DiceRollingSimulator.dll
